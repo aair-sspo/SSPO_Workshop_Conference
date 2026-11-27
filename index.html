@@ -362,6 +362,17 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
   html{scroll-behavior:auto}
 }
 
+
+/* Workshop intro video */
+.intro-video{margin:26px 0 8px}
+.intro-video video{display:block;width:100%;max-width:820px;aspect-ratio:16/9;background:#000;border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.intro-video figcaption{margin-top:10px;font-size:.9rem;color:var(--muted)}
+
+/* Workshop photo gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:22px 0 0;padding:0;list-style:none}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--line);border-radius:16px;box-shadow:var(--shadow);background:var(--lav-soft)}
+.gallery figcaption{margin-top:8px;font-size:.85rem;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -533,6 +544,31 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
     <p>เรียนรู้กระบวนการผลิตกายอุปกรณ์แบบดิจิทัลครบวงจร ตั้งแต่การประเมินผู้ป่วย การสแกนสามมิติ การออกแบบด้วยโปรแกรม Instalimb ONE ไปจนถึงการพิมพ์สามมิติและการตกแต่งชิ้นงาน วิทยากรจาก Instalimb / Paramount Bed (Thailand) 3 ท่าน และวิทยากรโรงเรียนฯ 3 ท่าน ฝึกปฏิบัติกับกรณีผู้ป่วยจริง</p>
     <ul class="flow" aria-label="Digital workflow"><li>Assess</li><li>Scan</li><li>Landmark</li><li>CAD</li><li>Print</li><li>Finish</li></ul>
     <p class="label" style="margin-top:6px">Instalimb · founded 2017 · 5,000+ 3D-printed prostheses in the Philippines &amp; India · used by ALIMCO and Jaipur Foot (BMVSS)</p>
+  </div>
+</section>
+
+<section class="section" id="intro-video">
+  <div class="wrap">
+    <h2>meet <b>Instalimb</b></h2>
+    <figure class="intro-video">
+      <video controls playsinline preload="metadata" poster="media/instalimb-intro-poster.jpg" aria-label="Instalimb introduction video, 27 seconds">
+        <source src="media/instalimb-intro-30s.mp4" type="video/mp4">
+      </video>
+      <figcaption>Instalimb: 3D-printed prosthetics, from scan to fitting (27 sec)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap">
+    <h2>from scan to <b>walking</b></h2>
+    <div class="gallery">
+      <figure><img src="media/gallery-1-scan.jpg" alt="Handheld 3D scan of a residual limb" loading="lazy" width="1400" height="933"><figcaption>1. Scan</figcaption></figure>
+      <figure><img src="media/gallery-2-design.jpg" alt="Landmarking and design on screen in Instalimb ONE" loading="lazy" width="1400" height="933"><figcaption>2. Design</figcaption></figure>
+      <figure><img src="media/gallery-3-print.jpg" alt="A socket being 3D printed" loading="lazy" width="1400" height="933"><figcaption>3. Print</figcaption></figure>
+      <figure><img src="media/gallery-4-fit.jpg" alt="Finished 3D-printed socket fitted to a prosthetic leg" loading="lazy" width="1400" height="933"><figcaption>4. Fit</figcaption></figure>
+      <figure><img src="media/gallery-5-walk.jpg" alt="Walking outdoors with a 3D-printed prosthesis" loading="lazy" width="1400" height="933"><figcaption>5. Walk</figcaption></figure>
+    </div>
   </div>
 </section>
 
