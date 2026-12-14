@@ -202,6 +202,7 @@ p{margin:0 0 14px;max-width:65ch}
 .type-title b{font-family:var(--script);font-weight:400;font-size:1.4em;letter-spacing:0;color:var(--pink-script)}
 .type-sub{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 10px}
 .list-head{margin-top:6px}
+.type-note-box{margin:0 0 8px;font-size:14px;line-height:1.55;background:var(--yellow);border-radius:14px;padding:10px 14px}
 .sub-head{margin-top:22px;color:var(--pink-ink)}
 .list-status{font-weight:600;margin:0}
 .list-head{font-family:var(--type);font-weight:600;font-size:15px;margin:0 0 8px;padding-bottom:8px;border-bottom:1.5px solid var(--line)}
@@ -658,7 +659,8 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
     <div>
       <h2>key <b>dates</b></h2>
       <ol class="dates">
-        <li><time>Coming soon</time><span>เปิดรับสมัคร</span></li>
+        <li><time>14 Dec 2569 · 10:00</time><span>เปิดรับสมัคร</span></li>
+        <li><time>21 Dec 2569</time><span>ส่งอีเมลให้ผู้ลงทะเบียนประเภทที่ 2 (30 ท่านแรก) ยืนยันสิทธิ์</span></li>
         <li class="key"><time>7 Jan 2570</time><span>ปิดรับสมัคร</span></li>
         <li class="key"><time>11 Jan 2570</time><span>ประกาศรายชื่อผู้มีสิทธิ์เข้าร่วม</span></li>
         <li><time>21 Jan 2570</time><span>ภาคบรรยายออนไลน์ (Zoom)</span></li>
@@ -671,22 +673,23 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
 <section class="section" id="participants">
   <div class="wrap">
     <h2>participant <b>list</b></h2>
-    <p class="lead">รายชื่อผู้ลงทะเบียน เรียงตามลำดับเวลาที่ลงทะเบียน แบ่งตามประเภทการเข้าร่วม</p>
+    <p class="lead">รายชื่อผู้ลงทะเบียน เรียงตามลำดับเวลาที่ลงทะเบียน แบ่งตามประเภทการเข้าร่วม (แสดงชื่อและนามสกุลเพียงบางส่วนเพื่อความเป็นส่วนตัว)</p>
     <p class="list-status" id="listStatus">รายชื่อจะแสดงเมื่อเปิดรับสมัคร</p>
     <div class="lists two" id="lists" hidden>
       <div class="type-card">
         <p class="type-tag">ประเภทที่ 1</p>
         <h3 class="type-title">All <b>online</b></h3>
         <p class="type-sub">Online ผ่าน Zoom ทั้ง 2 วัน · ไม่จำกัดจำนวน</p>
-        <h4 class="list-head">Registered <span id="t1Count"></span></h4>
+        <h4 class="list-head">Confirmed <span id="t1Count"></span></h4>
         <ol class="names" id="t1List"></ol>
         <p class="list-empty" id="t1Empty" hidden>ยังไม่มีผู้ลงทะเบียน</p>
       </div>
       <div class="type-card">
         <p class="type-tag pink">ประเภทที่ 2 · แบบมาตรฐาน</p>
         <h3 class="type-title">Online + <b>onsite</b></h3>
-        <p class="type-sub">วันที่ 1 Online ผ่าน Zoom · วันที่ 2 Onsite ณ โรงเรียนกายอุปกรณ์สิรินธร · รับ 30 ท่านแรก ลำดับที่ 31 เป็นต้นไปเป็นรายชื่อสำรอง และจะได้รับการติดต่อหากมีผู้สละสิทธิ์</p>
-        <h4 class="list-head">Confirmed <span id="t2Count"></span></h4>
+        <p class="type-sub">วันที่ 1 Online ผ่าน Zoom · วันที่ 2 Onsite ณ โรงเรียนกายอุปกรณ์สิรินธร · รับ 30 ท่านแรก ลำดับที่ 31 เป็นต้นไปเป็นรายชื่อสำรอง</p>
+        <p class="type-note-box">ผู้ลงทะเบียน 30 ท่านแรกจะได้รับอีเมลให้ยืนยันสิทธิ์ในวันที่ 21 ธันวาคม 2569 หากไม่ยืนยันภายในเวลาที่กำหนด รายชื่อสำรองจะได้รับสิทธิ์ตามลำดับ</p>
+        <h4 class="list-head">Registered <span id="t2Count"></span></h4>
         <ol class="names" id="t2List"></ol>
         <p class="list-empty" id="t2Empty" hidden>ยังไม่มีผู้ลงทะเบียน</p>
         <div id="subBlock" hidden>
@@ -703,7 +706,7 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
     <h2>sign <b>me up</b></h2>
     <p class="lead">ลงทะเบียนผ่านแบบฟอร์มออนไลน์ และเลือกประเภทที่ 2 แบบมาตรฐาน (วันที่ 1 Online ผ่าน Zoom และวันที่ 2 Onsite ที่โรงเรียนฯ รับ 30 ท่านแรก) หรือประเภทที่ 1 สำหรับผู้ที่ไม่สามารถเดินทางมาได้ (Online ผ่าน Zoom ทั้ง 2 วัน) ผู้มีสิทธิ์เข้าร่วมจะได้รับการแจ้งทางอีเมลภายในวันที่ 11 มกราคม 2570</p>
     <div class="actions"><a class="btn" id="regBtn" aria-disabled="true">Registration opens soon</a></div>
-    <p class="label" id="regSub">Registration link coming soon</p>
+    <p class="label" id="regSub">เปิดรับสมัครวันที่ 14 ธันวาคม 2569 เวลา 10:00 น.</p>
   </div>
 </section>
 </div>
@@ -719,18 +722,37 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
 </footer>
 
 <script>
-  /* Paste the Google Form link between the quotes, e.g. "https://forms.gle/xxxx" */
-  const REG_URL = "";
+  /* ---- Registration button ----
+     REG_URL: the Google Form link. OPEN_AT / CLOSE_AT: Thailand time (+07:00). */
+  const REG_URL  = "https://forms.gle/vzZJHDCjdmArorHPA";
+  const OPEN_AT  = new Date("2026-12-14T10:00:00+07:00");   // 14 ธ.ค. 2569 10:00 น.
+  const CLOSE_AT = new Date("2027-01-08T00:00:00+07:00");   // หลังวันที่ 7 ม.ค. 2570
 
-  const btn = document.getElementById("regBtn");
-  if (REG_URL) {
-    btn.href = REG_URL;
-    btn.target = "_blank";
-    btn.rel = "noopener";
-    btn.removeAttribute("aria-disabled");
-    btn.textContent = "Register now →";
-    document.getElementById("regSub").textContent = "Open until 7 Jan 2570 · Type 2: first 30 confirmed, then substitutes";
-  }
+  (function setupRegister() {
+    const btn = document.getElementById("regBtn");
+    const sub = document.getElementById("regSub");
+    function closedBtn(text) {
+      btn.removeAttribute("href"); btn.removeAttribute("target");
+      btn.setAttribute("aria-disabled", "true"); btn.textContent = text;
+    }
+    function update() {
+      const now = new Date();
+      if (!REG_URL || now < OPEN_AT) {
+        closedBtn("Opens 14 Dec · 10:00");
+        sub.textContent = "เปิดรับสมัครวันที่ 14 ธันวาคม 2569 เวลา 10:00 น.";
+        if (REG_URL) setTimeout(update, Math.min(OPEN_AT - now + 500, 3600000));
+      } else if (now >= CLOSE_AT) {
+        closedBtn("Registration closed");
+        sub.textContent = "ปิดรับสมัครแล้ว (7 มกราคม 2570)";
+      } else {
+        btn.href = REG_URL; btn.target = "_blank"; btn.rel = "noopener";
+        btn.removeAttribute("aria-disabled");
+        btn.textContent = "Register now →";
+        sub.textContent = "เปิดรับสมัครถึง 7 มกราคม 2570 · ประเภทที่ 2 รับ 30 ท่านแรก ลำดับถัดไปเป็นรายชื่อสำรอง";
+      }
+    }
+    update();
+  })();
 
   /* ---- Participant list (read from the published Google Sheet) ----
      Paste the CSV link of the names-only sheet tab between the quotes.
@@ -771,6 +793,16 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
       }));
     }
 
+    // Show only part of each name: "สมชาย ใจดี" -> "สมช*** ใจ***".
+    // Names that already contain * (masked in the sheet) are shown as they are.
+    const part = (word, n) => Array.from(word).slice(0, n).join("") + "***";
+    function maskName(name) {
+      if (name.includes("*")) return name;
+      const w = name.split(/\s+/).filter(Boolean);
+      if (!w.length) return "";
+      return w.length === 1 ? part(w[0], 3) : part(w[0], 3) + " " + part(w[w.length - 1], 2);
+    }
+
     fetch(SHEET_CSV_URL, { cache: "no-store" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(text => {
@@ -788,7 +820,8 @@ footer .org{grid-column:1/-1;justify-self:center;margin:4px 0 0;font-size:13px;c
           if (!name) return;
           if (statusCol >= 0 && /ยกเลิก|สละสิทธิ์|cancel/i.test(r[statusCol] || "")) return;
           const prefix = prefixCol >= 0 ? (r[prefixCol] || "").trim() : "";
-          const shown = prefix && !name.startsWith(prefix) ? prefix + " " + name : name;
+          const masked = maskName(name);
+          const shown = prefix && !name.startsWith(prefix) ? prefix + " " + masked : masked;
           const type = (typeCol >= 0 ? r[typeCol] || "" : "").toLowerCase();
           (TYPE2_WORDS.some(w => type.includes(w.toLowerCase())) ? t2 : t1).push(shown);
         });
